@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/apikeyinput.tsx","./src/components/historypanel.tsx","./src/components/modeselector.tsx","./src/components/optimizedresult.tsx","./src/components/promptinput.tsx","./src/lib/api.ts","./src/lib/types.ts"],"version":"5.9.3"}
